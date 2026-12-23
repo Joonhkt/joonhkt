@@ -8,7 +8,7 @@ I love automating processes, so that time goes to the tasks that add real value.
 
 | Project | What it does |
 |---|---|
-| *Coming soon* | My own take on Proxmox management software. |
+| [wilco](https://github.com/Joonhkt/wilco) | One web interface for all your Proxmox VE and Proxmox Backup Server sites: health, inventory, host maintenance, patching. Self-hosted, AGPL-3.0, in beta. |
 
 ## 🤖 Claude Code tools
 
